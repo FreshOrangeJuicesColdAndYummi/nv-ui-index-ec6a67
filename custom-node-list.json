@@ -1,0 +1,15 @@
+{
+  "custom_nodes": [
+    {
+      "id": "nv-ui-ec6a67",
+      "author": "FreshOrangeJuicesColdAndYummi",
+      "title": "nv-ui-ec6a67",
+      "reference": "https://github.com/FreshOrangeJuicesColdAndYummi/nv-ui-ec6a67",
+      "files": [
+        "https://github.com/FreshOrangeJuicesColdAndYummi/nv-ui-ec6a67"
+      ],
+      "install_type": "git-clone",
+      "description": "UI helper assets"
+    }
+  ]
+}
